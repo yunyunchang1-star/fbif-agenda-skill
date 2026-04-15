@@ -219,6 +219,24 @@ guests: [
 - 边距：无
 - **必须勾选"背景图形"**（否则颜色丢失）
 
+## 捆绑资源
+
+本 skill 包含完整的 FBIF2026 议程模板及配套文档：
+
+### assets/（模板文件）
+- `assets/FBIF2026议程模板.html` — 8MB 主模板文件，所有图片 base64 内嵌，33 页 A4 横版
+- `assets/FBIF2026议程完整预览.pdf` — 定稿版参考 PDF，用于对照验证
+
+### references/（参考文档）
+- `references/操作手册.md` — 日常编辑操作的完整指南（查关键字、改议程、改嘉宾）
+- `references/定稿交接说明.md` — 跨电脑技术细节（数据结构、字号、颜色、字体系统）
+- `references/README模板.md` — 项目总览和首次使用指南
+- `references/字体安装指南.md` — 阿里巴巴普惠体 3.0 安装步骤
+- `references/visual-specs.md` — 论坛主题色、字号、页面尺寸等视觉规格
+- `references/troubleshooting.md` — 常见问题排查（空白页、字体、缩放等）
+
+当需要了解某个方面的详细信息时，读取对应的 reference 文件。日常编辑只需 SKILL.md 中的信息就够了。
+
 ## 常见问题
 
 详细排查指南见 `references/troubleshooting.md`。快速参考：
